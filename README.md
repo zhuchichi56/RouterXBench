@@ -1,6 +1,11 @@
 # RouterXBench：Towards Fair and Comprehensive Evaluation of Routers in Collaborative LLM Systems
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2602.11877"><img src="https://img.shields.io/badge/arXiv-2602.11877-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://zhuchichi56.github.io/blog/routerxbench/"><img src="https://img.shields.io/badge/Blog-Explainer-1d4ed8.svg" alt="Blog"></a>
+</p>
+
+<p align="center">
   <a href="#-overview">🗺️ Overview</a> |
   <a href="#-evaluation">📏 Evaluation</a> |
   <a href="#-routers">🔀 Routers</a> |
